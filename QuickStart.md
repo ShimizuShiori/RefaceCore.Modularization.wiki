@@ -1,3 +1,6 @@
+# QuickStart
+
+
 This example easily show how to use **RefaceCore.Modulazrization** .
 
 There are 6 steps to implement this example
@@ -11,11 +14,11 @@ There are 6 steps to implement this example
 
 Now let's do it ....
 
-**Create an empty project**
+### **Create an empty project**
 
 Create a ConsoleApp and specify the framework version is **.Net Core 3.1**.
 
-**Add nuget package**
+### **Add nuget package**
 
 The following command will setup **RefaceCore.Modularization** to your project.
 
@@ -23,7 +26,7 @@ The following command will setup **RefaceCore.Modularization** to your project.
 Install-Package RefaceCore.Modularization -Version 3.1.0
 ```
 
-**Create a class as a Module Definition**
+### **Create a class as a Module Definition**
 
 Create a class which is named *QuickStartModule* .
 
@@ -55,7 +58,7 @@ public class QuickStartModule : Module
 
 *BasicModule* include all features that were implements in **RefaceCore.Modularization**
 
-**Create a test interface and it's implement class**
+### **Create a test interface and it's implement class**
 
 To demonstrate the feature of autometic registion, we need to create an interface and an implementation class .
 
@@ -95,7 +98,7 @@ We noticed that the class *DefaultGreeting* was attributed **RegsiterAs** ,
 This **ATTRIBUTE** will tell the framework , "I'm the service of *IGreeting* , Please help me to register into IOC-Container"
 
 
-**Write code for startup**
+### **Write code for startup**
 
 Everything was prepaired except the code for startup .
 
@@ -138,7 +141,7 @@ public class OnStarted : IOnStartedListener
 ```
 
 
-**Run**
+### **Run**
 
 Now, everything was finished , let'u run the Program ,
 you will find "HelloWorld" was shown in the Console .
@@ -149,5 +152,5 @@ It shows that the features of **RefaceCore.Modulazrization** were actived , and 
 
 ---
 
-Related Links:
+## Related Links:
 * [Code of this Example](https://github.com/ShimizuShiori/RefaceCore.Modularization/tree/main/Examples/01%20-%20QuickStarter)
