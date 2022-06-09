@@ -1,0 +1,1 @@
+**module definition** is a class which can descript all the information of a module.
