@@ -26,6 +26,8 @@ The following command will setup **RefaceCore.Modularization** to your project.
 Install-Package RefaceCore.Modularization -Version 3.1.0
 ```
 
+You can find the lastest version [here](https://www.nuget.org/packages/RefaceCore.Modularization/)
+
 ### **Create a class as a Module Definition**
 
 Create a class which is named *QuickStartModule* .
