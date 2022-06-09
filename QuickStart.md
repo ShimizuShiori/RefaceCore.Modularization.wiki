@@ -30,6 +30,8 @@ You can find the lastest version [here](https://www.nuget.org/packages/RefaceCor
 
 ### **Create a class as a Module Definition**
 
+[here](./What-is-a-module-definition) is the explanation of **Module Dfinition**.
+
 Create a class which is named *QuickStartModule* .
 
 Adding the following namespace at the top of this file 
